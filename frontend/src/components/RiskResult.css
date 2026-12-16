@@ -1,0 +1,146 @@
+.risk-report {
+  margin-top: 25px;
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+.report-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.report-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0f172a;
+}
+
+.report-title svg {
+  color: #2563eb;
+}
+
+.risk-badge {
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.risk-badge.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.risk-badge.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.report-subtitle {
+  margin: 22px 0 15px;
+  color: #0f172a;
+}
+
+.warning-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.warning-card svg {
+  color: #dc2626;
+  flex-shrink: 0;
+}
+
+.warning-card h4 {
+  color: #991b1b;
+  margin-bottom: 6px;
+}
+
+.warning-card p {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.recommendations {
+  padding: 20px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  margin-top: 22px;
+}
+
+.recommendations h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #15803d;
+  margin-bottom: 12px;
+}
+
+.recommendations ul {
+  padding-left: 22px;
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.report-note {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 18px;
+  text-align: center;
+}
+.analysis-type {
+    color: #64748b;
+    font-size: 13px;
+    margin: 15px 0;
+}
+
+.scam-type-result {
+    padding: 18px;
+    background: #eff6ff;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.scam-type-result h4 {
+    color: #1e40af;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.scam-type-result p {
+    color: #0f172a;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.ai-explanation {
+    margin: 22px 0;
+}
+
+.ai-explanation h4 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.ai-explanation p {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}

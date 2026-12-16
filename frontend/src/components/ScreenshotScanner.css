@@ -1,0 +1,190 @@
+.screenshot-scanner {
+  padding: 22px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+
+/* Heading */
+
+.screenshot-scanner h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.screenshot-scanner h3 svg {
+  color: #2563eb;
+}
+
+.scanner-description {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+/* Upload Area */
+
+.upload-area {
+  border: 2px dashed #93c5fd;
+  background: #eff6ff;
+  border-radius: 12px;
+  text-align: center;
+  padding: 30px 15px;
+  color: #2563eb;
+  transition: 0.3s;
+}
+
+.upload-area:hover {
+  background: #dbeafe;
+}
+
+.upload-area svg {
+  margin-bottom: 12px;
+}
+
+.upload-area label {
+  color: #2563eb;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.upload-area input {
+  max-width: 100%;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.upload-area input::file-selector-button {
+  background: #ffffff;
+  border: 1px solid #93c5fd;
+  color: #2563eb;
+  padding: 9px 15px;
+  border-radius: 6px;
+  margin-right: 10px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.upload-area p {
+  font-size: 12px;
+  color: #64748b;
+  margin-top: 8px;
+}
+
+/* Selected Image */
+
+.selected-file {
+  font-size: 13px;
+  color: #334155;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+/* Extract Button */
+
+.extract-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 13px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.extract-btn:hover {
+  background: #1d4ed8;
+}
+
+.extract-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* Extraction Status */
+
+.scanner-status {
+  padding: 12px;
+  background: #dbeafe;
+  color: #1e40af;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+/* Privacy Note */
+
+.scanner-note {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .screenshot-scanner {
+    padding: 15px;
+  }
+
+  .upload-area {
+    padding: 20px 10px;
+  }
+}
+/* Scanner Loading Animation */
+
+.scanner-loading {
+  animation: scannerSpin 1s linear infinite;
+}
+
+@keyframes scannerSpin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Indeterminate Progress Bar */
+
+.scan-progress {
+  height: 7px;
+  background: #dbeafe;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 18px;
+}
+
+.scan-progress-bar {
+  height: 100%;
+  width: 40%;
+  background: #2563eb;
+  border-radius: 10px;
+  animation: scanProgress 1.5s ease-in-out infinite;
+}
+
+@keyframes scanProgress {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(350%);
+  }
+}

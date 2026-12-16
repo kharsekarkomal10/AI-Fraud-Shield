@@ -1,0 +1,80 @@
+.how-section {
+  padding: 80px 6%;
+  background: #ffffff;
+}
+
+.how-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.how-heading h2 {
+  font-size: 36px;
+  color: #0f172a;
+  margin-bottom: 14px;
+}
+
+.how-heading p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.steps-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.step-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  border-color: #93c5fd;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.08);
+}
+
+.step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 24px;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 18px;
+}
+
+.step-card h3 {
+  color: #0f172a;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.step-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .steps-container {
+    grid-template-columns: 1fr;
+  }
+
+  .how-heading h2 {
+    font-size: 28px;
+  }
+}
